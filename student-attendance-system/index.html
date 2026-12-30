@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beginner-friendly student attendance system built with HTML, CSS and JavaScript.">
+  <title>Student Attendance System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">MINI PROJECT · STUDENT MANAGEMENT</p>
+        <h1>Student Attendance <span>System</span></h1>
+        <p class="header-copy">Add students, mark daily attendance, and quickly review each student’s attendance percentage.</p>
+      </div>
+      <div class="date-card">
+        <small>TODAY</small>
+        <strong id="todayDate">--</strong>
+      </div>
+    </header>
+
+    <section class="summary-grid" aria-label="Attendance summary">
+      <article class="summary-card"><span class="summary-icon blue">S</span><div><small>TOTAL STUDENTS</small><strong id="totalStudents">0</strong></div></article>
+      <article class="summary-card"><span class="summary-icon green">P</span><div><small>PRESENT TODAY</small><strong id="presentToday">0</strong></div></article>
+      <article class="summary-card"><span class="summary-icon red">A</span><div><small>ABSENT TODAY</small><strong id="absentToday">0</strong></div></article>
+      <article class="summary-card"><span class="summary-icon amber">L</span><div><small>LATE TODAY</small><strong id="lateToday">0</strong></div></article>
+    </section>
+
+    <section class="workspace-grid">
+      <aside class="panel add-panel">
+        <div class="panel-heading"><span class="panel-number">01</span><div><h2>Add student</h2><p>Create a new student record.</p></div></div>
+        <form id="studentForm">
+          <label for="studentName">Student name</label>
+          <input id="studentName" type="text" placeholder="e.g. Rahul Sharma" autocomplete="off" required>
+          <label for="rollNumber">Roll number</label>
+          <input id="rollNumber" type="text" placeholder="e.g. CS-101" autocomplete="off" required>
+          <button class="primary-button" type="submit">Add Student <span>+</span></button>
+        </form>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </aside>
+
+      <section class="panel attendance-panel">
+        <div class="panel-heading attendance-heading">
+          <div class="heading-with-number"><span class="panel-number">02</span><div><h2>Daily attendance</h2><p>Mark today’s status for each student.</p></div></div>
+          <div class="toolbar">
+            <input id="searchInput" type="search" placeholder="Search student..." aria-label="Search students">
+            <select id="statusFilter" aria-label="Filter attendance status">
+              <option value="all">All status</option>
+              <option value="present">Present</option>
+              <option value="absent">Absent</option>
+              <option value="late">Late</option>
+              <option value="unmarked">Unmarked</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Student</th><th>Roll no.</th><th>Today</th><th>Attendance</th><th>Action</th></tr></thead>
+            <tbody id="attendanceTable"></tbody>
+          </table>
+          <div id="emptyState" class="empty-state"><span>+</span><h3>No students yet</h3><p>Add your first student using the form on the left.</p></div>
+        </div>
+      </section>
+    </section>
+
+    <footer class="app-footer"><span>Student Attendance System</span><small>Data is saved in this browser using localStorage.</small></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
