@@ -1,9 +1,9 @@
-# Atharv Vibhuti
+# Arnav P Vibhuti
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.svg">
-  <img src="assets/readme/hero-dark.svg" alt="Atharv Vibhuti — Student, Programmer and Future Software Developer" width="1200">
+  <img src="assets/readme/hero-dark.svg" alt="Arnav P Vibhuti — Student, Programmer and Future Software Developer" width="1200">
 </picture>
 
 [Portfolio](https://github.com/atharvvibhuti2006-debug/atharvvibhuti2006-debug) · [LinkedIn](https://www.linkedin.com/in/atharv-vibhuti/) · [GitHub](https://github.com/atharvvibhuti2006-debug)
@@ -77,5 +77,5 @@ A systems concept for visualizing how CPU scheduling algorithms allocate process
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/footer-light.svg">
-  <img src="assets/readme/footer-dark.svg" alt="Atharv Vibhuti — learning in public and building thoughtfully" width="1200">
+  <img src="assets/readme/footer-dark.svg" alt="Arnav P Vibhuti — learning in public and building thoughtfully" width="1200">
 </picture>
